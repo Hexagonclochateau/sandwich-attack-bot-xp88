@@ -1,4 +1,4 @@
-# 
+# MEV-optimized sandwich attack bot | degen-coin-scanning + take-profit offers the most advanced sandwich attack bot, with degen-coin-scanning and take-profit. Ideal for
 
 
 
